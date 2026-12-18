@@ -21,7 +21,7 @@ In sich geschlossenes Ökosystem aus lokaler KI-Infrastruktur und kognitiver For
 Postapokalyptisches Sandbox-Spiel auf einer komplett eigenen Zero-GC-Engine (`C# 14` / `.NET 10` / `Vulkan 1.3` / `SDL3`) mit datengetriebenen Cube-Sphere-Welten, analytischer Erosion, Smooth-Snapped-Voxel-Terrain und Fabrik-Automatisierung.
 
 ### 3. SolisLite Shader-Familie (`GLSL` · `Slang` · `Vulkan`)
-Modulare Suite aus Echtzeit-Shadern auf Basis eines gemeinsamen, extrem ressourcenschonenden Lighting-Cores ohne unnötigen VRAM-Verbrauch (**über 3.000 Downloads** auf [Modrinth](https://modrinth.com) & [CurseForge](https://curseforge.com)):
+Modulare Suite aus Echtzeit-Shadern auf Basis eines gemeinsamen, extrem ressourcenschonenden Lighting-Cores ohne unnötigen VRAM-Verbrauch (**über 3.000 Downloads** auf [Modrinth](https://modrinth.com/shaderpacks/solislite) & [CurseForge](https://curseforge.com/minecraft/shaderpacks/solislite)):
 - **SolisLite Core:** Gemeinsame Basis-Beleuchtung und Schatten-Pipeline, optimiert für hohe FPS auf iGPUs und schwächeren Laptops.
 - **Oberflächen- & Hardware-Varianten:** Austauschbare Material-/Surface-Module und skalierbare Qualitätsstufen für unterschiedliche GPU-Budgets.
 - **Engine-Port (MaJuTiKi):** Native `Vulkan`- / `Slang`-Umsetzung für das eigene Voxel-Rendering.
