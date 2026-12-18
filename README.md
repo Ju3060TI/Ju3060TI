@@ -15,7 +15,7 @@ Building software from scratch with deterministic memory layouts, zero cloud dep
 - **Local AI Runtime (`N2 MoE Studio`):** 3-tier MoE paging (VRAM / RAM / NVMe `.xmap`), deterministic memory vault, and autonomous local coding agents.
 - **Game Dev & Graphics (`MaJuTiKi`):** Custom Zero-GC `C# 14 / .NET 10 / Vulkan 1.3` engine with data-driven cube-sphere worlds and analytical erosion.
 - **AGI Research (`NERON 1`):** `no_std` Rust memory-mapped causal pointer graph with utility weights and sleep consolidation (zero matrix multiplications).
-- **Real-Time Shaders (`SolisLite`):** Modular shader suite (`GLSL` / `Slang` / `Vulkan`) built for zero VRAM waste and high FPS on low-end GPUs.
+- **Real-Time Shaders (`Solis Shader Family`):** Modular shader suite (`GLSL` / `Slang` / `Vulkan`) built on a shared lighting core with zero wasted VRAM.
 
 ### Current Projects
 
@@ -30,11 +30,11 @@ A self-contained local AI and cognitive research ecosystem engineered for consum
 Post-apocalyptic sandbox game built on a fully custom Zero-GC engine. Combines data-driven cube-sphere worlds, analytical stream-power erosion, smooth-snapped voxel terrain, factory automation, and reactive AI systems.
 - **Stack:** `C# 14` · `.NET 10 LTS` · `Vulkan 1.3` · `SDL3` · `GLSL`
 
-#### 3. SolisLite Shader Family
-Modular suite of real-time shaders built around one shared, lightweight lighting core with zero wasted VRAM (**3,000+ downloads** across [Modrinth](https://www.modrinth.com/shaders/solislite) & [CurseForge](https://www.curseforge.com/minecraft/shaders/solislite)):
-- **SolisLite Core:** Shared base lighting and shadow pipeline tuned for high FPS on iGPUs and low-end laptops.
-- **Surface & Hardware Tiers:** Swappable material modules and scalable quality presets matched to different GPU budgets.
-- **Engine Port (MaJuTiKi):** Native `Vulkan` / `Slang` adaptation tailored for custom voxel rendering.
+#### 3. Solis Shader Family
+Modular suite of real-time shaders built around one shared, lightweight lighting core with zero wasted VRAM (**3,000+ downloads** across [Modrinth](https://modrinth.com/shader/solislite) & [CurseForge](https://curseforge.com)):
+- **SolisLite (Active Beta):** Ultra-lightweight shader built for iGPUs & low-end laptops (30+ FPS, pure GPU math, 0% VRAM waste) — [Modrinth](https://modrinth.com/shader/solislite) · [CurseForge](https://curseforge.com).
+- **Solis (Coming Soon):** Mid-tier variant tuned for 60+ FPS @ 1080p.
+- **SolisRay (Coming Soon):** High-end variant targeting 60+ FPS @ 1440p/4K.
 - **Stack:** `GLSL` · `Slang` · `Vulkan`
 
 ### Status & Online Presence
@@ -53,7 +53,7 @@ Software-Entwicklung von Grund auf – mit deterministischen Speicher-Layouts, n
 - **Lokale KI-Runtime (`N2 MoE Studio`):** 3-Tier-MoE-Paging (VRAM / RAM / NVMe `.xmap`), deterministischer Memory Vault und autonome lokale Coding-Agenten.
 - **Game Dev & Grafik (`MaJuTiKi`):** Eigene Zero-GC-Engine in `C# 14 / .NET 10 / Vulkan 1.3` mit datengetriebenen Cube-Sphere-Voxelwelten und analytischer Erosion.
 - **AGI-Forschung (`NERON 1`):** Memory-gemappter, kausaler Pointer-Graph in `no_std` Rust mit Utility-Gewichten und Schlaf-Konsolidierung (komplett ohne Matrix-Multiplikationen).
-- **Echtzeit-Shader (`SolisLite`):** Modulare Shader-Suite (`GLSL` / `Slang` / `Vulkan`) ohne unnötigen VRAM-Verbrauch für hohe FPS auf schwächerer Hardware.
+- **Echtzeit-Shader (`Solis Shader-Familie`):** Modulare Shader-Suite (`GLSL` / `Slang` / `Vulkan`) auf Basis eines gemeinsamen Lighting-Cores ohne unnötigen VRAM-Verbrauch.
 
 ### Aktuelle Projekte
 
@@ -68,11 +68,11 @@ Ein in sich geschlossenes Ökosystem aus lokaler KI-Infrastruktur und kognitiver
 Postapokalyptisches Sandbox-Spiel auf einer komplett eigenen Zero-GC-Engine. Verbindet datengetriebene Cube-Sphere-Welten, analytische Erosion, Smooth-Snapped-Voxel-Terrain, Fabrik-Automatisierung und reaktive KI-Systeme.
 - **Stack:** `C# 14` · `.NET 10 LTS` · `Vulkan 1.3` · `SDL3` · `GLSL`
 
-#### 3. SolisLite Shader-Familie
-Modulare Suite aus Echtzeit-Shadern auf Basis eines gemeinsamen, extrem ressourcenschonenden Lighting-Cores ohne unnötigen VRAM-Verbrauch (**über 3.000 Downloads** auf [Modrinth](https://www.modrinth.com/shaders/solislite) & [CurseForge](https://www.curseforge.com/minecraft/shaders/solislite)):
-- **SolisLite Core:** Gemeinsame Basis-Beleuchtung und Schatten-Pipeline, optimiert für hohe FPS auf iGPUs und schwächeren Laptops.
-- **Oberflächen- & Hardware-Varianten:** Austauschbare Material-Module und skalierbare Qualitätsstufen für unterschiedliche GPU-Budgets.
-- **Engine-Port (MaJuTiKi):** Native `Vulkan`- / `Slang`-Umsetzung für das eigene Voxel-Rendering.
+#### 3. Solis Shader-Familie
+Modulare Suite aus Echtzeit-Shadern auf Basis eines gemeinsamen, extrem ressourcenschonenden Lighting-Cores ohne unnötigen VRAM-Verbrauch (**über 3.000 Downloads** auf [Modrinth](https://modrinth.com/shader/solislite) & [CurseForge](https://curseforge.com)):
+- **SolisLite (Aktive Beta):** Ultra-leichter Shader für iGPUs & schwächere Laptops (30+ FPS, reine GPU-Mathematik, 0 % VRAM-Verschwendung) — [Modrinth](https://modrinth.com/shader/solislite) · [CurseForge](https://curseforge.com).
+- **Solis (Coming Soon):** Mid-Tier-Variante für 60+ FPS @ 1080p.
+- **SolisRay (Coming Soon):** High-End-Variante für 60+ FPS @ 1440p/4K.
 - **Stack:** `GLSL` · `Slang` · `Vulkan`
 
 ### Status & Online-Präsenz
