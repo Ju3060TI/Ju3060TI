@@ -31,7 +31,7 @@ Post-apocalyptic sandbox game built on a fully custom Zero-GC engine. Combines d
 - **Stack:** `C# 14` · `.NET 10 LTS` · `Vulkan 1.3` · `SDL3` · `GLSL`
 
 #### 3. SolisLite Shader Family
-Modular suite of real-time shaders built around one shared, lightweight lighting core with zero wasted VRAM (**3,000+ downloads** across [Modrinth](https://modrinth.com) & [CurseForge](https://curseforge.com)):
+Modular suite of real-time shaders built around one shared, lightweight lighting core with zero wasted VRAM (**3,000+ downloads** across [Modrinth](https://www.modrinth.com/shaders/solislite) & [CurseForge](https://www.curseforge.com/minecraft/shaders/solislite)):
 - **SolisLite Core:** Shared base lighting and shadow pipeline tuned for high FPS on iGPUs and low-end laptops.
 - **Surface & Hardware Tiers:** Swappable material modules and scalable quality presets matched to different GPU budgets.
 - **Engine Port (MaJuTiKi):** Native `Vulkan` / `Slang` adaptation tailored for custom voxel rendering.
@@ -69,7 +69,7 @@ Postapokalyptisches Sandbox-Spiel auf einer komplett eigenen Zero-GC-Engine. Ver
 - **Stack:** `C# 14` · `.NET 10 LTS` · `Vulkan 1.3` · `SDL3` · `GLSL`
 
 #### 3. SolisLite Shader-Familie
-Modulare Suite aus Echtzeit-Shadern auf Basis eines gemeinsamen, extrem ressourcenschonenden Lighting-Cores ohne unnötigen VRAM-Verbrauch (**über 3.000 Downloads** auf [Modrinth](https://modrinth.com) & [CurseForge](https://curseforge.com)):
+Modulare Suite aus Echtzeit-Shadern auf Basis eines gemeinsamen, extrem ressourcenschonenden Lighting-Cores ohne unnötigen VRAM-Verbrauch (**über 3.000 Downloads** auf [Modrinth](https://www.modrinth.com/shaders/solislite) & [CurseForge](https://www.curseforge.com/minecraft/shaders/solislite)):
 - **SolisLite Core:** Gemeinsame Basis-Beleuchtung und Schatten-Pipeline, optimiert für hohe FPS auf iGPUs und schwächeren Laptops.
 - **Oberflächen- & Hardware-Varianten:** Austauschbare Material-Module und skalierbare Qualitätsstufen für unterschiedliche GPU-Budgets.
 - **Engine-Port (MaJuTiKi):** Native `Vulkan`- / `Slang`-Umsetzung für das eigene Voxel-Rendering.
