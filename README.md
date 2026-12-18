@@ -40,7 +40,7 @@ Modular suite of real-time shaders built around one shared, lightweight lighting
 ### Status & Online Presence
 
 - **External Websites:** All external project websites (including **Mörser-Karl GX** and **Flarechat**) are **currently offline** pending host migration.
-- **GitHub Pages Only:** Only project documentation and the `Solis-Shader-Licence` are currently hosted online via **GitHub Pages**.
+- **GitHub Pages Only:** Only project documentation and the `Solis-Shader-Licence` `Portfolio-Ju3060TI` are currently hosted online via **GitHub Pages**.
 
 ---
 
@@ -78,7 +78,7 @@ Modulare Suite aus Echtzeit-Shadern auf Basis eines gemeinsamen, extrem ressourc
 ### Status & Online-Präsenz
 
 - **Externe Websites:** Alle externen Projekt-Websites (einschließlich **Mörser-Karl GX** und **Flarechat**) sind **aktuell offline** (Host-Migration ausstehend).
-- **Nur GitHub Pages:** Online erreichbar sind derzeit ausschließlich die Dokumentation sowie die `Solis-Shader-Licence` über **GitHub Pages**.
+- **Nur GitHub Pages:** Online erreichbar sind derzeit ausschließlich die Dokumentation sowie die `Solis-Shader-Licence` oder `Portfolio-Ju3060TI` über **GitHub Pages**.
 
 ---
 
