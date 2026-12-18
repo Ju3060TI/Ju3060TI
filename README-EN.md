@@ -21,7 +21,7 @@ Self-contained local AI runtime and cognitive research ecosystem built for consu
 Post-apocalyptic sandbox game built on a fully custom Zero-GC engine (`C# 14` / `.NET 10` / `Vulkan 1.3` / `SDL3`), featuring data-driven cube-sphere worlds, analytical erosion, smooth-snapped voxel terrain, and factory automation.
 
 ### 3. SolisLite Shader Family (`GLSL` · `Slang` · `Vulkan`)
-A modular suite of real-time shaders built on one shared, lightweight lighting core with zero wasted VRAM (**3,000+ downloads** across [Modrinth](https://modrinth.com) & [CurseForge](https://curseforge.com)):
+A modular suite of real-time shaders built on one shared, lightweight lighting core with zero wasted VRAM (**3,000+ downloads** across [Modrinth](https://modrinth.com/shader/solislite) & [CurseForge](https://www.curseforge.com/minecraft/shaders/solislite)):
 - **SolisLite Core:** Shared base lighting and shadow pipeline tuned for high FPS on integrated GPUs and low-end laptops.
 - **Surface & Hardware Tiers:** Swappable material/surface modules and scalable quality presets matched to different GPU budgets.
 - **Engine Port (MaJuTiKi):** Native `Vulkan` / `Slang` adaptation tailored for custom voxel rendering.
