@@ -1,49 +1,70 @@
 # Ju3060TI
 
-Developer building performant software from the ground up — systems programming, real-time graphics, local AI inference.
+**Systems programming · Real-time graphics · Local AI inference**
+
+I build software from the ground up — no framework overhead, no cloud dependencies,
+no abstractions I didn't write myself. Current focus: a local multi-agent coding
+runtime (N2 MoE Studio) and a custom Vulkan voxel engine (MaJuTiKi).
+
+---
+
+## Focus Areas
+
+| Area | What I'm building |
+|---|---|
+| **Local AI** | N2 MoE Studio — autonomous coding factory, multi-agent orchestration, MoE routing, low-latency IPC |
+| **Game Dev / Graphics** | MaJuTiKi — custom C# 14 / .NET 10 / Vulkan engine, infinite procedural voxel worlds |
+| **Shaders** | SolisLite — modular real-time shader family (GLSL / Slang) |
+| **Web (archived)** | Mörser-Karl GX sandbox shell, Flarechat — offline, pending migration |
 
 ---
 
 ## Projects
 
-### NERON AI
-**Local inference engine**
+### NERON AI & N2 MoE Studio
+Local, autonomous coding factory. Specialized coding agents built on the Qwen-Flash
+line (currently Qwen 3.8 Flash, scaling to future generations) write, test and ship
+software entirely on local hardware.
 
-Multi-agent system with 22B parameters running fully local on a single GPU. Focused on low latency and efficient inter-process memory.
+**Architecture roadmap**
+- `N2 MoE Studio` — the runtime: multi-agent engine, MoE routing, inter-process memory management
+- `N2 (ANI)` — specialized coding agents running inside the factory
+- `N1 (AGI)` — next architecture tier for generalized reasoning
+- `N0 (ASI)` — long-horizon research vision for scaled autonomous systems
 
-`Rust` `CUDA` `IPC`
+**Stack:** Rust · CUDA · IPC · Qwen · Local AI Agents
+
+### MaJuTiKi & Custom Engine
+Flagship sandbox game, moved off Unreal Engine onto a fully custom engine.
+Infinite procedural voxel worlds with no loading screens and constant memory
+footprint, powered by the in-house **Blocks** voxel tech and **SolisLite** shaders.
+
+**Stack:** C# 14 · .NET 10 · Vulkan · GLSL · Slang
+
+### SolisLite Shader Family
+Modular real-time shaders on a shared, optimized lighting core. Surface models
+are swappable without touching the core; variants scale by hardware budget.
+
+**Stack:** GLSL · Slang · Vulkan
+
+### MaJuTiKi: Hollow Creek
+Smaller spin-off used to test mechanics, atmosphere and engine features in
+isolation before they land in the main game.
+
+### Archived / Offline
+- **Mörser-Karl GX** — isolated, sandboxed browser shell for private web apps (HTML/CSS/JS)
+- **Flarechat** — real-time chat platform (groups, friends, private mode); offline pending host migration
 
 ---
 
-### Blocks
-**3D voxel engine**
+## Public Presence
 
-Real-time engine for infinite voxel worlds. Terrain generated procedurally with no loading times and constant memory usage.
-
-`C#` `Slang, GLSL` `Vulkan`
+Core repositories, the `Solis-Shader-Licence`, and documentation are public on GitHub.
+Everything else is either in active development or archived.
 
 ---
 
-### Mörser-Karl GX
-**Custom web browser**
+## Contact
 
-Isolated browser with its own interface and a built-in access shield. Built as a sandboxed environment for private web apps — everything runs inside its own shell, outside the regular web.
-
-`Javascript` `HTML` `CSS`
-
----
-
-### Flarechat
-**Web application**
-
-Chat platform with groups, friend system and a private mode. Runs entirely inside the Mörser-Karl GX browser environment.
-
-`Javascript` `HTML` `CSS`
-
----
-
-## Links
-
-- **Portfolio** — [Portfolio-Ju3060TI](https://ju3060ti.github.io/portfolio-ju3060ti)
-- **Downloads** — [Google Drive](https://drive.google.com/drive/folders/17yMk3H0MnS5oIw4Ntv57aWh6cFB37Wpw?usp=sharing)
-- **Email** — ju3060ti@gmail.com
+- GitHub: [@Ju3060TI](https://github.com/Ju3060TI)
+- Email: [ju3060ti@gmail.com](mailto:ju3060ti@gmail.com)
